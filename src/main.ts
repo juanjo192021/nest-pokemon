@@ -10,8 +10,12 @@ async function bootstrap() {
   // Configurar pipes de validación globales
   app.useGlobalPipes(
     new ValidationPipe({
-      whitelist: true,
-      forbidNonWhitelisted: true,
+      whitelist: true, // Eliminar propiedades no definidas en los DTOs
+      forbidNonWhitelisted: true, // Lanzar un error si hay propiedades no permitidas
+      transform: true, // Habilitar la transformación automática de tipos
+      transformOptions: {
+        enableImplicitConversion: true, // Permitir la conversión implícita de tipos
+      },
     }),
   );
 
