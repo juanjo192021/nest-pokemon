@@ -1,0 +1,15 @@
+services:
+  db:
+    container_name: pokedex-db
+    image: mongo:5
+    restart: always #unless-stopped
+    ports:
+      - 27017:27017
+    environment:
+      MONGODB_DATABASE: nest-pokemon
+    volumes:
+      - data-pokedex:/data/db
+      - config-pokedex:/data/configdb 
+volumes:
+  data-pokedex:
+  config-pokedex:
