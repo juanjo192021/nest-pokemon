@@ -2,7 +2,23 @@
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
 
-# Proyecto Pokedex 
+#📌 Nest Pokémon – Pokedex API
+
+Un proyecto desarrollado con NestJS que implementa un CRUD de Pokémon utilizando MongoDB 5 como base de datos, levantada en contenedores con Docker. Incluye semillas de datos desde la API pública de Pokémon y validación de DTOs para garantizar integridad en las operaciones.
+
+## ✨ Características
+
+- CRUD completo de Pokémon
+
+- Base de datos MongoDB 5 en Docker
+
+- Semilla automática desde la API de Pokémon
+
+- Validación y transformación de DTOs con class-validator y class-transformer
+
+- Configuración de variables de entorno con joi
+
+- Ejemplo práctico de integración de MongoDB con NestJS
 
 ## Description
 
