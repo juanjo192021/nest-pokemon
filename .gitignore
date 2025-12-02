@@ -6,6 +6,9 @@
 
 .env
 .env.prod
+Dockerfile
+docker-compose.yml
+docker-compose.prod.yml
 
 # Logs
 logs
